@@ -257,6 +257,8 @@ export function registerEVMResources(server: McpServer) {
         const network = params.network as string;
         const address = params.address as string;
         const tokenAddress = params.tokenAddress as string;
+// TODO: Modify tokenAddress for requirements: BOUNTY 50 usd token
+          throw new Error("Not implemented: Modify tokenAddress for requirements: BOUNTY 50 usd token");
 
         const balance = await services.getERC20Balance(
           tokenAddress as Address,
